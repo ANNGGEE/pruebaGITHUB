@@ -41,7 +41,7 @@ sudo nano /etc/tomcat10/server.xml
 
 **Configuración principal**
 
-Es el archivo principal de configuración de _Tomcat_. Define cómo se inicia y organiza el servidor y
+Es el archivo principal de configuración de **_Tomcat_**. Define cómo se inicia y organiza el servidor y
 cómo recibe las conexiones de los usuarios.
 
 Elementos que se pueden configurar:
@@ -59,7 +59,7 @@ Elementos que se pueden configurar:
 **Configuración de aplicaciones web**
 
 Es un archivo que define la configuración general de las aplicaciones web. Permite establecer cómo
-se comportan las aplicaciones desplegadas en _Tomcat_.
+se comportan las aplicaciones desplegadas en **_Tomcat_**.
 
 Elementos que se pueden configurar:
 * **servlet:** define los servlets de una aplicación.
@@ -80,7 +80,7 @@ aplicación puede tener su propio **WEB-INF/web.xml**.
 **Usuarios y permisos**
 
 Es el archivo encargado de gestionar los usuarios, las contraseñas y los roles de acceso a las
-herramientas de administración de _Tomcat_.
+herramientas de administración de **_Tomcat_**.
 
 Elementos que se pueden configurar:
 * **user:** permite crear usuarios y asignarles un nombre y contraseña.
@@ -145,7 +145,7 @@ que una aplicación tenga configuraciones específicas que la modifiquen.
 
 * **context.xml:** define opciones y recursos asociados a los contextos de las aplicaciones.
   
-Los cuatro archivos tienen funciones diferentes, pero trabajan conjuntamente para permitir que _Tomcat_ funcione y administre las aplicaciones web.
+Los cuatro archivos tienen funciones diferentes, pero trabajan conjuntamente para permitir que **_Tomcat_** funcione y administre las aplicaciones web.
 
 El mapa representa las relaciones funcionales entre los archivos, no significa que unos archivos importen directamente a los otros.
 
@@ -160,7 +160,7 @@ ls -l /etc/tomcat10/tomcat-users.xml
 ls -l /etc/tomcat10/context.xml
 ```
 
-Para comprobar la existencia de los archivos de configuración de Tomcat, se ha utilizado el comando ls, que permite listar el contenido del directorio y mostrar información detallada de los archivos.
+Para comprobar la existencia de los archivos de configuración de **_Tomcat_**, se ha utilizado el comando ls, que permite listar el contenido del directorio y mostrar información detallada de los archivos.
 
 ```bash
 ls -l /etc/tomcat10
@@ -168,7 +168,7 @@ ls -l /etc/tomcat10
 
 <img width="924" height="508" alt="CD Y LS -L" src="https://github.com/user-attachments/assets/c80f09ab-6cb8-4466-b17c-02e9da4e4d41" />
 
-También podemos consultar los archivos con _cat_, sin modificarlos:
+También podemos consultar los archivos con _`cat`_, sin modificarlos:
 
 ```bash
 sudo cat /etc/tomcat10/server.xml
@@ -177,7 +177,7 @@ sudo cat /etc/tomcat10/tomcat-users.xml
 sudo cat /etc/tomcat10/context.xml
 ```
 
-También se puede realizar una búsqueda específica de los cuatro archivos mediante el comando find:
+También se puede realizar una búsqueda específica de los cuatro archivos mediante el comando **`find`**:
 
 ```bash
 sudo find /etc/tomcat10/ -name "server.xml" -o -name "web.xml" -o -name "tomcat-users.xml" -o -name "context.xml"
@@ -231,4 +231,4 @@ sudo nano /etc/tomcat10/context.xml
 
 A través de estos comandos se ha podido consultar el contenido de cada archivo e identificar su función y los diferentes elementos que se pueden configurar en ellos.
 
-En esta práctica he aprendido a localizar e identificar los principales archivos de configuración de Apache Tomcat. He conocido la función de `server.xml`, `web.xml`, `tomcat-users.xml` y `context.xml`, así como los diferentes parámetros que permiten configurar el servidor, las aplicaciones web, los usuarios y los recursos. Además, he realizado un mapa visual para comprender mejor cómo se relacionan estos archivos dentro del funcionamiento de Tomcat.
+En esta práctica he aprendido a localizar e identificar los principales archivos de configuración de **Apache Tomcat**. He conocido la función de `server.xml`, `web.xml`, `tomcat-users.xml` y `context.xml`, así como los diferentes parámetros que permiten configurar el servidor, las aplicaciones web, los usuarios y los recursos. Además, he realizado un mapa visual para comprender mejor cómo se relacionan estos archivos dentro del funcionamiento de **_Tomcat_**.
