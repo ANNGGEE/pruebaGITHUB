@@ -2,7 +2,7 @@
 
 ## **Localización de los archivos de configuración**
 
-Si se ha instalado **_Tomcat 10_** mediante **apt** en **Ubuntu**, los archivos se encuentran normalmente en:
+Si se ha instalado **_Tomcat 10_** mediante **`apt`** en **Ubuntu**, los archivos se encuentran normalmente en:
 
 ```bash
 /etc/tomcat10/
