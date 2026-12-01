@@ -423,6 +423,7 @@ A diferencia del comando anterior, este muestra todos los contenedores existente
 Esto ha permitido comprobar el estado de los contenedores durante los diferentes intentos de configuración y detectar si alguno de ellos se había detenido.
 
 **Inicio del servidor web Nginx**
+
 Inicio y comprobación del servidor web Nginx
 
 Durante las primeras pruebas, se han producido algunos problemas para acceder correctamente al servidor Nginx desde el navegador. Para solucionarlo, se ha eliminado el contenedor anterior y se ha creado nuevamente, utilizando la misma configuración de puertos y el nombre webserver. Posteriormente, se ha iniciado mediante el siguiente comando:
