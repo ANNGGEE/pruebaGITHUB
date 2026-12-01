@@ -386,7 +386,7 @@ Esta advertencia es un comportamiento esperado cuando se utilizan certificados a
 
 <img width="1365" height="729" alt="imagen" src="https://github.com/user-attachments/assets/7ae86ad4-3598-4dd0-b1a9-586f4b0addea" />
 
-COMPROBACIÓN MEDIANTE TERMINAL (BORRAR SI NO ES NECESARIO)
+COMPROBACIÓN MEDIANTE TERMINAL
 
 <img width="702" height="456" alt="imagen" src="https://github.com/user-attachments/assets/11685d8e-1a84-4fa9-8d49-62e1bd695222" />
 
