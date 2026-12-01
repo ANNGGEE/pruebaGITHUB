@@ -404,6 +404,7 @@ En este caso, el funcionamiento es similar al anterior, pero se utilizan otros p
 De esta manera, se dispone de dos contenedores independientes: uno destinado a ejecutar Nginx y otro destinado a ejecutar Tomcat.
 
 **Comprobación del estado de los contenedores**
+
 Una vez creados los dos contenedores, se ha comprobado su estado mediante el siguiente comando:
 
 ```bash
