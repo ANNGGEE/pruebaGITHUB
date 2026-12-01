@@ -280,7 +280,7 @@ Este comando solicita a Docker que ejecute un contenedor a partir de la imagen h
 
 Al ejecutar el comando, Docker comprueba si la imagen se encuentra disponible localmente. Si no está descargada, la obtiene automáticamente desde Docker Hub. Posteriormente, crea y ejecuta un contenedor a partir de dicha imagen.
 
-Si el proceso se realiza correctamente, aparece el mensaje «Hello from Docker!», acompañado de una explicación de las operaciones realizadas.
+Si el proceso se realiza correctamente, aparece el mensaje "Hello from Docker!", acompañado de una explicación de las operaciones realizadas.
 
 La aparición de este mensaje confirma que el cliente de Docker ha conseguido comunicarse con el motor, descargar la imagen y crear y ejecutar un contenedor correctamente.
 
@@ -356,6 +356,7 @@ En esta práctica se van a utilizar dos herramientas:
 * **Apache Tomcat:** se utilizará como servidor de aplicaciones para ejecutar una aplicación web.
 
 ### **Instalación y configuración de los contenedores en Docker**
+
 En primer lugar, se han buscado las imágenes de Nginx y Tomcat disponibles en Docker Hub, que es el repositorio desde el que Docker permite obtener imágenes para crear contenedores.
 
 Para buscar la imagen de Nginx se ha utilizado el siguiente comando:
@@ -438,7 +439,8 @@ Una vez iniciado correctamente, se ha comprobado su funcionamiento accediendo de
 Al acceder a esta dirección, se muestra la página de bienvenida predeterminada de Nginx, confirmando que el servidor web está funcionando correctamente y que responde a las peticiones realizadas a través del puerto 8080.
 
 **Comprobación y configuración del servidor de aplicaciones Tomcat**
-Durante las primeras pruebas, al acceder a Tomcat desde el navegador mediante http://localhost:8081, no se mostraba ninguna página web, apareciendo el mensaje «Página no encontrada». Tras realizar varias comprobaciones, se detectó que era necesario disponer de una aplicación web desplegada en la ruta principal del servidor para poder visualizar contenido.
+
+Durante las primeras pruebas, al acceder a Tomcat desde el navegador mediante http://localhost:8081, no se mostraba ninguna página web, apareciendo el mensaje "Página no encontrada". Tras realizar varias comprobaciones, se detectó que era necesario disponer de una aplicación web desplegada en la ruta principal del servidor para poder visualizar contenido.
 
 Para identificar el problema, se han consultado inicialmente los registros del contenedor mediante:
 
