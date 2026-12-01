@@ -137,13 +137,13 @@ que una aplicación tenga configuraciones específicas que la modifiquen.
                      - Opciones
 
 **Explicación del mapa:**
-* **server.xml** configura la estructura general del servidor y los conectores que reciben las peticiones.
+* **server.xml:** configura la estructura general del servidor y los conectores que reciben las peticiones.
 
-* **web.xml** establece las reglas y configuraciones generales de las aplicaciones web.
+* **web.xml:** establece las reglas y configuraciones generales de las aplicaciones web.
   
-* **tomcat-users.xml** gestiona los usuarios y sus permisos para acceder a las herramientas administrativas.
+* **tomcat-users.xml:** gestiona los usuarios y sus permisos para acceder a las herramientas administrativas.
 
-* **context.xml** define opciones y recursos asociados a los contextos de las aplicaciones.
+* **context.xml:** define opciones y recursos asociados a los contextos de las aplicaciones.
   
 Los cuatro archivos tienen funciones diferentes, pero trabajan conjuntamente para permitir que _Tomcat_ funcione y administre las aplicaciones web.
 
