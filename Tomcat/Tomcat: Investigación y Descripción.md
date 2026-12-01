@@ -1,6 +1,8 @@
 # Tomcat: Investigación y descripción
 
-**Apache Tomcat** es un servidor web y contenedor de servlets de código abierto que permite ejecutar aplicaciones escritas en lenguaje Java dentro de un entorno web. Mientras que un servidor web tradicional solo sabe entregar archivos estáticos (como páginas HTML, imágenes o hojas de estilo CSS), **Tomcat** es capaz de procesar lógica de programación compleja en tiempo real y generar contenido dinámico para cada usuario.
+**Apache Tomcat** 
+
+Es un servidor web y contenedor de servlets de código abierto que permite ejecutar aplicaciones escritas en lenguaje Java dentro de un entorno web. Mientras que un servidor web tradicional solo sabe entregar archivos estáticos (como páginas HTML, imágenes o hojas de estilo CSS), **Tomcat** es capaz de procesar lógica de programación compleja en tiempo real y generar contenido dinámico para cada usuario.
 
 ## **Componentes principales**
 1. **Catalina**
