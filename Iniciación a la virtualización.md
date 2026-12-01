@@ -495,6 +495,7 @@ http://localhost:8081
 De esta manera, se ha solucionado el problema inicial y se ha conseguido visualizar correctamente la aplicación web de ejemplo proporcionada por Apache Tomcat.
 
 **Comprobación de ambos servidores desde el navegador**
+
 Una vez iniciados y configurados los dos contenedores, se ha comprobado su funcionamiento accediendo a ellos desde el navegador web de Ubuntu.
 
 Para acceder al servidor web Nginx, se ha introducido la siguiente dirección:
