@@ -268,15 +268,15 @@ jobs:
 
 **¿Qué significa cada parte?**
 
-**name:** establece el nombre del flujo de trabajo.
-**on:** indica el evento que inicia la ejecución.
-**push:** hace que el flujo se active cuando se suben cambios.
-**branches:** _[main]:_ limita la ejecución a los cambios subidos a la rama main.
-**jobs:** define los trabajos que se van a realizar.
-**runs-on:** ubuntu-latest: indica que el trabajo se ejecutará en un entorno Linux proporcionado por GitHub.
-**steps:** contiene los pasos que se ejecutarán de forma secuencial.
-**uses:** actions/checkout@v4: utiliza una acción que obtiene el código del repositorio.
-**run:** ejecuta un comando de consola; en este caso, muestra un mensaje.
+* **name:** establece el nombre del flujo de trabajo.
+* **on:** indica el evento que inicia la ejecución.
+* **push:** hace que el flujo se active cuando se suben cambios.
+* **branches:** _[main]:_ limita la ejecución a los cambios subidos a la rama main.
+* **jobs:** define los trabajos que se van a realizar.
+* **runs-on:** ubuntu-latest: indica que el trabajo se ejecutará en un entorno Linux proporcionado por GitHub.
+* **steps:** contiene los pasos que se ejecutarán de forma secuencial.
+* **uses:** actions/checkout@v4: utiliza una acción que obtiene el código del repositorio.
+* **run:** ejecuta un comando de consola; en este caso, muestra un mensaje.
 
 Este archivo debe guardarse dentro de la ruta _.github/workflows/_, por ejemplo, como _mi-primer-workflow.yml_. Una vez guardado en el repositorio, _GitHub Actions_ podrá ejecutarlo cuando se produzca el evento configurado.
 
