@@ -291,7 +291,7 @@ Para copiar el archivo se utiliza el siguiente comando:
 sudo cp ~/holamundo.war /var/lib/tomcat10/webapps/
 ```
 
-<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/500bb758-afa4-4b61-b427-416183d309b1" />
+<img width="887" height="108" alt="ls y sudo cp primera mitad" src="https://github.com/user-attachments/assets/980587b1-0ae1-47d3-b9cf-a50eb4e5b8bf" />
 
 **_Tomcat_** dispone de un mecanismo de despliegue automático que supervisa el directorio **webapps**.
 Cuando detecta un nuevo **archivo WAR**, inicia su proceso de despliegue sin necesidad de realizar manualmente una instalación desde el servidor.
@@ -351,7 +351,7 @@ Ejecutamos:
 ls -l /var/lib/tomcat10/webapps/
 ```
 
-<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/2b28ee53-265c-4abb-a6dd-6310d0788a19" />
+<img width="887" height="142" alt="ls y sudo cp segunda mitad" src="https://github.com/user-attachments/assets/b0a5323f-f91d-482b-8d1c-fda5f305666a" />
 
 Si el despliegue se ha realizado correctamente, deberían aparecer los siguientes elementos:
 
