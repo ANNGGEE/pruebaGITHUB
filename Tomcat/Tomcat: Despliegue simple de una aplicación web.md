@@ -22,7 +22,7 @@ Entre los elementos que puede contener encontramos:
 
 Para realizar esta práctica se ha creado una aplicación web sencilla llamada `holamundo`, cuyo objetivo es mostrar un mensaje de bienvenida en el navegador.
 
-En lugar de descargar un archivo WAR externo, se ha optado por crear una aplicación propia para comprender mejor el proceso de empaquetado y despliegue.
+En lugar de descargar un **archivo WAR** externo, se ha optado por crear una aplicación propia para comprender mejor el proceso de empaquetado y despliegue.
 
 ## 2.1. **Creación de la estructura de directorios**
 
