@@ -34,9 +34,12 @@ mkdir -p ~/holamundo/WEB-INF
 
 La estructura inicial queda de la siguiente manera:
 
-`text
+```text
+
 holamundo/
-└── WEB-INF/`
+
+└── WEB-INF/
+```
 
 La carpeta **WEB-INF** contiene los archivos internos de configuración de la aplicación y no es accesible directamente desde el navegador.
 
