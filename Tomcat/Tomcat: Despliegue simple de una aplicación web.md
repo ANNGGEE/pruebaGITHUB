@@ -60,15 +60,173 @@ nano ~/holamundo/index.jsp
 Se introduce el siguiente contenido:
 
 ```jsp
-<html>
+
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ page import="java.time.LocalDateTime" %>
+<%@ page import="java.time.format.DateTimeFormatter" %>
+
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-    <title>Mi primera aplicación</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi primera aplicación web - Tomcat</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #172554, #2563eb);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .contenedor {
+            background: white;
+            max-width: 750px;
+            width: 100%;
+            padding: 45px;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+            text-align: center;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #172554;
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .descripcion {
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .tarjeta {
+            background: #f1f5f9;
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 25px;
+        }
+
+        .tarjeta h2 {
+            color: #1e40af;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            color: #475569;
+            line-height: 1.7;
+        }
+
+        .estado {
+            color: #15803d;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .fecha {
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 25px;
+        }
+
+        footer {
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+            margin-top: 25px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>¡Hola, mundo!</h1>
-    <p>Mi primera aplicación desplegada en Apache Tomcat.</p>
+
+    <div class="contenedor">
+
+        <span class="etiqueta">MI PRIMER DESPLIEGUE WEB</span>
+
+        <h1>¡Hola, mundo!</h1>
+
+        <p class="descripcion">
+            ¡Bienvenido a mi primera aplicación web desplegada
+            en Apache Tomcat!
+            Esta página forma parte de una práctica de administración
+            y configuración de servidores web.
+        </p>
+
+        <div class="tarjeta">
+
+            <h2>Sobre esta aplicación</h2>
+
+            <p>
+                Esta aplicación ha sido desarrollada utilizando
+                JavaServer Pages (JSP) y HTML, y empaquetada
+                en un archivo WAR para su despliegue en Tomcat.
+            </p>
+
+            <p class="estado">
+                ✓ Aplicación desplegada correctamente
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h2>Información del servidor</h2>
+
+            <p><strong>Servidor:</strong> Apache Tomcat 10</p>
+
+            <p><strong>Tecnología:</strong> JavaServer Pages (JSP)</p>
+
+            <p><strong>Tipo de archivo:</strong> WAR</p>
+
+            <p><strong>Directorio:</strong> webapps</p>
+
+        </div>
+
+        <p class="fecha">
+            Página generada el:
+            <%= LocalDateTime.now().format(
+                DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss")
+            ) %>
+        </p>
+
+        <footer>
+            Práctica de despliegue de aplicaciones web
+            · Unidad 4 · Apache Tomcat
+        </footer>
+
+    </div>
+
 </body>
 </html>
+
 ```
 
 <img width="1919" height="1022" alt="HTML Y CSS" src="https://github.com/user-attachments/assets/2f31c817-3537-4864-91b3-930d794b543d" />
