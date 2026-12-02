@@ -1,8 +1,10 @@
+# Tomcat: Despliegue simple de una aplicación web
+
 En esta práctica se va a trabajar con el despliegue de aplicaciones web en Apache Tomcat mediante **archivos WAR (Web Application Archive)**. Para ello, vamos a crear una aplicación sencilla que mostrará un mensaje de bienvenida, se empaquetará en formato WAR y se copiará al directorio webapps de Tomcat.
 
 A lo largo de la actividad se observará cómo Tomcat detecta y despliega automáticamente la aplicación, explicando los pasos que realiza internamente para ponerla en funcionamiento. Finalmente, se accederá a la aplicación desde un navegador web para comprobar que el despliegue se ha realizado correctamente y se recogerán capturas de pantalla como evidencia del proceso.
 
-# 1. **¿Qué es un archivo WAR?**
+## 1. **¿Qué es un archivo WAR?**
 
 Un **archivo WAR (Web Application Archive)** es un paquete que contiene todos los elementos necesarios para desplegar una aplicación web Java en un servidor de aplicaciones como Apache Tomcat.
 
@@ -18,13 +20,13 @@ Entre los elementos que puede contener encontramos:
 
 **_Tomcat_** utiliza estos archivos para preparar, desplegar y ejecutar la aplicación web.
 
-# 2. **Creación de la aplicación web**
+## 2. **Creación de la aplicación web**
 
 Para realizar esta práctica se ha creado una aplicación web sencilla llamada `holamundo`, cuyo objetivo es mostrar un mensaje de bienvenida en el navegador.
 
 En lugar de descargar un **archivo WAR** externo, se ha optado por crear una aplicación propia para comprender mejor el proceso de empaquetado y despliegue.
 
-## 2.1. **Creación de la estructura de directorios**
+### 2.1. **Creación de la estructura de directorios**
 
 En primer lugar, se crea la carpeta principal de la aplicación y su correspondiente directorio WEB-INF.
 
@@ -45,7 +47,7 @@ holamundo/
 
 La carpeta **WEB-INF** contiene los archivos internos de configuración de la aplicación y no es accesible directamente desde el navegador.
 
-## 2.2. **Creación de la página JSP**
+### 2.2. **Creación de la página JSP**
 
 A continuación, vamos a crear el archivo **index.jsp**, que será la página principal de nuestra aplicación.
 
@@ -75,7 +77,7 @@ Este archivo contiene una página web sencilla que muestra un mensaje de bienven
 
 Aunque se utiliza la extensión **.jsp**, en este ejemplo no se han incluido instrucciones **JSP dinámicas**. **_Tomcat_** igualmente puede procesarlo como una página **JSP**.
 
-# 3. **Generación del archivo WAR**
+## 3. **Generación del archivo WAR**
 
 Una vez creada la aplicación, es necesario empaquetar todos sus archivos en un único **archivo WAR** para que **_Tomcat_** pueda desplegarla.
 
@@ -118,7 +120,7 @@ holamundo.war
 
 Este archivo contiene la aplicación web preparada para ser desplegada en **_Tomcat_**.
 
-# 4. **Despliegue del archivo WAR en Tomcat**
+## 4. **Despliegue del archivo WAR en Tomcat**
 
 Con el **archivo WAR** generado, el siguiente paso consiste en copiarlo al directorio de aplicaciones de **_Tomcat_**.
 
@@ -139,7 +141,7 @@ sudo cp ~/holamundo.war /var/lib/tomcat10/webapps/
 **_Tomcat_** dispone de un mecanismo de despliegue automático que supervisa el directorio **webapps**.
 Cuando detecta un nuevo **archivo WAR**, inicia su proceso de despliegue sin necesidad de realizar manualmente una instalación desde el servidor.
 
-# 5. **Proceso de despliegue automático de Tomcat**
+## 5. **Proceso de despliegue automático de Tomcat**
 
 Esta es una de las partes más importantes de la práctica, ya que permite comprender qué sucede internamente cuando se introduce un **archivo WAR** en el directorio **webapps**.
 **_Tomcat_** realiza diferentes operaciones para preparar la aplicación y dejarla disponible para los usuarios.
@@ -185,7 +187,7 @@ http://localhost:8080/holamundo/
 
 Por tanto, el despliegue automático permite instalar aplicaciones web simplemente copiando sus **archivos WAR** al directorio correspondiente, sin tener que configurar manualmente cada aplicación.
 
-# 6. **Comprobación del despliegue**
+## 6. **Comprobación del despliegue**
 Para comprobar que **_Tomcat_** ha desplegado correctamente nuestra aplicación, podemos consultar el contenido del directorio **webapps**.
 
 Ejecutamos:
@@ -215,7 +217,7 @@ sudo systemctl status tomcat10
 
 Si aparece como `active (running)`, significa que el servicio **_Tomcat_** está funcionando.
 
-# **7. Acceso a la aplicación desde el navegador**
+## **7. Acceso a la aplicación desde el navegador**
 Una vez comprobado el despliegue, abrimos un navegador web y accedemos a la siguiente dirección:
 
 ```text
@@ -224,7 +226,7 @@ http://localhost:8080/holamundo/
 
 <img width="1919" height="1031" alt="localhost8080" src="https://github.com/user-attachments/assets/133638b8-5708-43b6-a749-56b6d894d5e2" />
 
-# 8. **Conclusión**
+## 8. **Conclusión**
 
 Mediante esta práctica se ha aprendido a crear una aplicación web sencilla, empaquetarla en formato **WAR** y desplegarla automáticamente en **_Apache Tomcat_**.
 
