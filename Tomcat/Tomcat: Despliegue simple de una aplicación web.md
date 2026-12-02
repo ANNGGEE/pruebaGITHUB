@@ -32,6 +32,8 @@ En primer lugar, se crea la carpeta principal de la aplicación y su correspondi
 mkdir -p ~/holamundo/WEB-INF
 ```
 
+<img width="626" height="150" alt="NANO Y MKDIR" src="https://github.com/user-attachments/assets/9df3acf9-56c3-44a6-996b-ba6deabf6b16" />
+
 La estructura inicial queda de la siguiente manera:
 
 ```text
@@ -51,6 +53,8 @@ A continuación, vamos a crear el archivo **index.jsp**, que será la página pr
 nano ~/holamundo/index.jsp
 ```
 
+<img width="626" height="150" alt="NANO Y MKDIR" src="https://github.com/user-attachments/assets/4629fcfc-4664-4d33-b4cc-131156df06ec" />
+
 Se introduce el siguiente contenido:
 
 ```jsp
@@ -64,6 +68,8 @@ Se introduce el siguiente contenido:
 </body>
 </html>
 ```
+
+<img width="1919" height="1022" alt="HTML Y CSS" src="https://github.com/user-attachments/assets/2f31c817-3537-4864-91b3-930d794b543d" />
 
 Este archivo contiene una página web sencilla que muestra un mensaje de bienvenida.
 
@@ -81,12 +87,21 @@ Si no está instalada, se puede instalar mediante:
 sudo apt install zip
 ```
 
+<img width="899" height="844" alt="INSTALL Y ERROR" src="https://github.com/user-attachments/assets/3dba78c3-0da4-45da-8da5-e4da72bdb460" />
+
+<img width="874" height="314" alt="INSTALL CORRECTO" src="https://github.com/user-attachments/assets/b6066eaf-b8c5-4040-8df9-085a134c5fba" />
+
 Después, se accede al directorio de la aplicación y se genera el paquete:
 
 ```bash
 cd ~/holamundo
 zip -r ~/holamundo.war .
 ```
+
+<img width="685" height="129" alt="CD Y ZIP" src="https://github.com/user-attachments/assets/9241edec-0ecb-4827-9568-77563a92c46f" />
+
+<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/84cc371c-7625-495a-a80e-9e0ec2287e2d" />
+<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/8c1eb146-d184-4ba9-a784-16fe9075c409" />
 
 El comando realiza las siguientes operaciones:
 
@@ -118,6 +133,8 @@ Para copiar el archivo se utiliza el siguiente comando:
 ```bash
 sudo cp ~/holamundo.war /var/lib/tomcat10/webapps/
 ```
+
+<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/500bb758-afa4-4b61-b427-416183d309b1" />
 
 **_Tomcat_** dispone de un mecanismo de despliegue automático que supervisa el directorio **webapps**.
 Cuando detecta un nuevo **archivo WAR**, inicia su proceso de despliegue sin necesidad de realizar manualmente una instalación desde el servidor.
@@ -164,6 +181,8 @@ En nuestro caso, se podrá acceder a ella mediante la dirección:
 http://localhost:8080/holamundo/
 ```
 
+<img width="1919" height="1031" alt="localhost8080" src="https://github.com/user-attachments/assets/43e1bfc8-0cdc-4e54-983c-6c2600504cd5" />
+
 Por tanto, el despliegue automático permite instalar aplicaciones web simplemente copiando sus **archivos WAR** al directorio correspondiente, sin tener que configurar manualmente cada aplicación.
 
 # 6. **Comprobación del despliegue**
@@ -174,6 +193,8 @@ Ejecutamos:
 ```bash
 ls -l /var/lib/tomcat10/webapps/
 ```
+
+<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/2b28ee53-265c-4abb-a6dd-6310d0788a19" />
 
 Si el despliegue se ha realizado correctamente, deberían aparecer los siguientes elementos:
 
@@ -190,6 +211,8 @@ También podemos comprobar el estado del servicio:
 sudo systemctl status tomcat10
 ```
 
+<img width="1868" height="622" alt="sudosystemctlstatus" src="https://github.com/user-attachments/assets/e6faff86-bab0-43d6-b9df-67c6233bf102" />
+
 Si aparece como `active (running)`, significa que el servicio **_Tomcat_** está funcionando.
 
 # **7. Acceso a la aplicación desde el navegador**
@@ -198,6 +221,8 @@ Una vez comprobado el despliegue, abrimos un navegador web y accedemos a la sigu
 ```text
 http://localhost:8080/holamundo/
 ```
+
+<img width="1919" height="1031" alt="localhost8080" src="https://github.com/user-attachments/assets/133638b8-5708-43b6-a749-56b6d894d5e2" />
 
 # 8. **Conclusión**
 
