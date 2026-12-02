@@ -1,6 +1,6 @@
 # Tomcat: Despliegue simple de una aplicación web
 
-En esta práctica se va a trabajar con el despliegue de aplicaciones web en Apache Tomcat mediante **archivos WAR (Web Application Archive)**. Para ello, vamos a crear una aplicación sencilla que mostrará un mensaje de bienvenida, se empaquetará en formato **WAR** y se copiará al directorio webapps de **_Tomcat_**.
+En esta práctica se va a trabajar con el despliegue de aplicaciones web en **_Apache Tomcat_** mediante **archivos WAR (Web Application Archive)**. Para ello, vamos a crear una aplicación sencilla que mostrará un mensaje de bienvenida, se empaquetará en formato **WAR** y se copiará al directorio webapps de **_Tomcat_**.
 
 A lo largo de la actividad se observará cómo **_Tomcat_** detecta y despliega automáticamente la aplicación, explicando los pasos que realiza internamente para ponerla en funcionamiento. Finalmente, se accederá a la aplicación desde un navegador web para comprobar que el despliegue se ha realizado correctamente y se recogerán capturas de pantalla como evidencia del proceso.
 
