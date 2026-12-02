@@ -97,9 +97,9 @@ El comando realiza las siguientes operaciones:
 
 Una vez ejecutado, se obtiene el archivo:
 
-`text
+```text
 holamundo.war
-`
+```
 
 Este archivo contiene la aplicación web preparada para ser desplegada en **_Tomcat_**.
 
@@ -109,9 +109,9 @@ Con el **archivo WAR** generado, el siguiente paso consiste en copiarlo al direc
 
 En una instalación de **_Tomcat 10_** realizada mediante los paquetes de **Ubuntu**, el directorio habitual es:
 
-`text
+```text
 /var/lib/tomcat10/webapps/
-`
+```
 
 Para copiar el archivo se utiliza el siguiente comando:
 
@@ -160,9 +160,9 @@ Este **servlet** será el encargado de generar la respuesta que recibirá el nav
 Una vez finalizado correctamente el despliegue, la aplicación queda disponible para recibir peticiones **HTTP**.
 En nuestro caso, se podrá acceder a ella mediante la dirección:
 
-`text
+```text
 http://localhost:8080/holamundo/
-`
+```
 
 Por tanto, el despliegue automático permite instalar aplicaciones web simplemente copiando sus **archivos WAR** al directorio correspondiente, sin tener que configurar manualmente cada aplicación.
 
@@ -177,10 +177,10 @@ ls -l /var/lib/tomcat10/webapps/
 
 Si el despliegue se ha realizado correctamente, deberían aparecer los siguientes elementos:
 
-`text
+```text
 holamundo.war
 holamundo/
-`
+```
 
 La presencia del **archivo WAR** y del directorio extraído permite comprobar que **_Tomcat_** ha realizado el despliegue de la aplicación.
 
@@ -195,7 +195,9 @@ Si aparece como `active (running)`, significa que el servicio **_Tomcat_** está
 # **7. Acceso a la aplicación desde el navegador**
 Una vez comprobado el despliegue, abrimos un navegador web y accedemos a la siguiente dirección:
 
-`http://localhost:8080/holamundo/`
+```text
+http://localhost:8080/holamundo/
+```
 
 # 8. **Conclusión**
 
