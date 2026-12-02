@@ -34,7 +34,7 @@ En primer lugar, se crea la carpeta principal de la aplicación y su correspondi
 mkdir -p ~/holamundo/WEB-INF
 ```
 
-<img width="626" height="150" alt="NANO Y MKDIR" src="https://github.com/user-attachments/assets/9df3acf9-56c3-44a6-996b-ba6deabf6b16" />
+<img width="626" height="85" alt="NANO Y MKDIR primera mitad" src="https://github.com/user-attachments/assets/af615c46-314e-4cbe-b0fb-2381c4794182" />
 
 La estructura inicial queda de la siguiente manera:
 
@@ -55,7 +55,7 @@ A continuación, vamos a crear el archivo **index.jsp**, que será la página pr
 nano ~/holamundo/index.jsp
 ```
 
-<img width="626" height="150" alt="NANO Y MKDIR" src="https://github.com/user-attachments/assets/4629fcfc-4664-4d33-b4cc-131156df06ec" />
+<img width="626" height="69" alt="NANO Y MKDIR segunda mitad" src="https://github.com/user-attachments/assets/2cebe316-4c0b-4d7b-b3f8-aa1acc3a1ee3" />
 
 Se introduce el siguiente contenido:
 
