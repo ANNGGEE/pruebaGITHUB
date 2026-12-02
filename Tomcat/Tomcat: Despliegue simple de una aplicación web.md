@@ -1,1 +1,203 @@
+En esta práctica se va a trabajar con el despliegue de aplicaciones web en Apache Tomcat mediante **archivos WAR (Web Application Archive)**. Para ello, vamos a crear una aplicación sencilla que mostrará un mensaje de bienvenida, se empaquetará en formato WAR y se copiará al directorio webapps de Tomcat.
 
+A lo largo de la actividad se observará cómo Tomcat detecta y despliega automáticamente la aplicación, explicando los pasos que realiza internamente para ponerla en funcionamiento. Finalmente, se accederá a la aplicación desde un navegador web para comprobar que el despliegue se ha realizado correctamente y se recogerán capturas de pantalla como evidencia del proceso.
+
+# 1. **¿Qué es un archivo WAR?**
+
+Un **archivo WAR (Web Application Archive)** es un paquete que contiene todos los elementos necesarios para desplegar una aplicación web Java en un servidor de aplicaciones como Apache Tomcat.
+
+Su funcionamiento es parecido al de un **archivo ZIP**, ya que agrupa diferentes archivos y carpetas en un único paquete, pero utiliza una estructura específica para las aplicaciones web **Java**.
+
+Entre los elementos que puede contener encontramos:
+
+* **Archivos JSP**, utilizados para generar páginas web dinámicas.
+* **Archivos HTML**, **CSS** y **JavaScript**.
+* La carpeta **WEB-INF**, que almacena archivos internos de la aplicación.
+* El archivo **`web.xml`**, utilizado para configurar determinados aspectos de la aplicación.
+* Clases **Java** y **bibliotecas** necesarias para su funcionamiento.
+
+**_Tomcat_** utiliza estos archivos para preparar, desplegar y ejecutar la aplicación web.
+
+# 2. **Creación de la aplicación web**
+
+Para realizar esta práctica se ha creado una aplicación web sencilla llamada `holamundo`, cuyo objetivo es mostrar un mensaje de bienvenida en el navegador.
+
+En lugar de descargar un archivo WAR externo, se ha optado por crear una aplicación propia para comprender mejor el proceso de empaquetado y despliegue.
+
+## 2.1. **Creación de la estructura de directorios**
+
+En primer lugar, se crea la carpeta principal de la aplicación y su correspondiente directorio WEB-INF.
+
+```bash
+mkdir -p ~/holamundo/WEB-INF
+```
+
+La estructura inicial queda de la siguiente manera:
+
+`text
+holamundo/
+└── WEB-INF/`
+
+La carpeta **WEB-INF** contiene los archivos internos de configuración de la aplicación y no es accesible directamente desde el navegador.
+
+## 2.2. **Creación de la página JSP**
+
+A continuación, vamos a crear el archivo **index.jsp**, que será la página principal de nuestra aplicación.
+
+```bash
+nano ~/holamundo/index.jsp
+```
+
+Se introduce el siguiente contenido:
+
+```jsp
+<html>
+<head>
+    <title>Mi primera aplicación</title>
+</head>
+<body>
+    <h1>¡Hola, mundo!</h1>
+    <p>Mi primera aplicación desplegada en Apache Tomcat.</p>
+</body>
+</html>
+```
+
+Este archivo contiene una página web sencilla que muestra un mensaje de bienvenida.
+
+Aunque se utiliza la extensión **.jsp**, en este ejemplo no se han incluido instrucciones **JSP dinámicas**. **_Tomcat_** igualmente puede procesarlo como una página **JSP**.
+
+# 3. **Generación del archivo WAR**
+
+Una vez creada la aplicación, es necesario empaquetar todos sus archivos en un único **archivo WAR** para que **_Tomcat_** pueda desplegarla.
+
+Para ello, se utiliza la herramienta **zip**.
+
+Si no está instalada, se puede instalar mediante:
+
+```bash
+sudo apt install zip
+```
+
+Después, se accede al directorio de la aplicación y se genera el paquete:
+
+```bash
+cd ~/holamundo
+zip -r ~/holamundo.war .
+```
+
+El comando realiza las siguientes operaciones:
+
+* **zip:** ejecuta la herramienta de compresión.
+* **-r:** indica que debe incluir también los directorios y su contenido.
+* **~/holamundo.war:** establece el nombre y la ubicación del archivo generado.
+* **.:** indica que se deben incluir todos los elementos del directorio actual.
+
+Una vez ejecutado, se obtiene el archivo:
+
+`text
+holamundo.war
+`
+
+Este archivo contiene la aplicación web preparada para ser desplegada en **_Tomcat_**.
+
+# 4. **Despliegue del archivo WAR en Tomcat**
+
+Con el **archivo WAR** generado, el siguiente paso consiste en copiarlo al directorio de aplicaciones de **_Tomcat_**.
+
+En una instalación de **_Tomcat 10_** realizada mediante los paquetes de **Ubuntu**, el directorio habitual es:
+
+`text
+/var/lib/tomcat10/webapps/
+`
+
+Para copiar el archivo se utiliza el siguiente comando:
+
+```bash
+sudo cp ~/holamundo.war /var/lib/tomcat10/webapps/
+```
+
+**_Tomcat_** dispone de un mecanismo de despliegue automático que supervisa el directorio **webapps**.
+Cuando detecta un nuevo **archivo WAR**, inicia su proceso de despliegue sin necesidad de realizar manualmente una instalación desde el servidor.
+
+# 5. **Proceso de despliegue automático de Tomcat**
+
+Esta es una de las partes más importantes de la práctica, ya que permite comprender qué sucede internamente cuando se introduce un **archivo WAR** en el directorio **webapps**.
+**_Tomcat_** realiza diferentes operaciones para preparar la aplicación y dejarla disponible para los usuarios.
+
+Las principales fases del proceso son las siguientes:
+
+### 1. **Detección del archivo WAR**
+
+**_Tomcat_** supervisa el directorio webapps mediante su mecanismo de despliegue automático.
+Cuando detecta un nuevo **archivo WAR**, identifica que existe una aplicación web que debe desplegarse.
+
+### 2. **Descompresión del archivo**
+
+**_Tomcat_** extrae el contenido del **archivo WAR** y crea un directorio con el mismo nombre.
+En este caso, genera la carpeta **holamundo**, que contiene los archivos de nuestra aplicación.
+
+### 3. **Lectura de la estructura de la aplicación**
+
+**_Tomcat_** examina los archivos y directorios que forman parte de la aplicación.
+Entre ellos se encuentran las páginas **JSP**, los recursos estáticos y la carpeta **WEB-INF**.
+También puede leer el **archivo `WEB-INF/web.xml`** si existe, para obtener información sobre la configuración de la aplicación.
+
+### 4. **Creación y configuración del contexto**
+
+**_Tomcat_** crea el contexto de la aplicación web y prepara los recursos necesarios para su funcionamiento.
+También configura los componentes internos que necesita para gestionar las peticiones **HTTP**.
+
+### 5. **Preparación de las páginas JSP**
+
+Cuando se solicita una página **JSP** por primera vez, el motor **Jasper** de **_Tomcat_** se encarga de traducirla a código **Java** y compilarla a un **servlet**, si es necesario.
+Este **servlet** será el encargado de generar la respuesta que recibirá el navegador.
+
+### 6. **Aplicación disponible**
+
+Una vez finalizado correctamente el despliegue, la aplicación queda disponible para recibir peticiones **HTTP**.
+En nuestro caso, se podrá acceder a ella mediante la dirección:
+
+`text
+http://localhost:8080/holamundo/
+`
+
+Por tanto, el despliegue automático permite instalar aplicaciones web simplemente copiando sus **archivos WAR** al directorio correspondiente, sin tener que configurar manualmente cada aplicación.
+
+# 6. **Comprobación del despliegue**
+Para comprobar que **_Tomcat_** ha desplegado correctamente nuestra aplicación, podemos consultar el contenido del directorio **webapps**.
+
+Ejecutamos:
+
+```bash
+ls -l /var/lib/tomcat10/webapps/
+```
+
+Si el despliegue se ha realizado correctamente, deberían aparecer los siguientes elementos:
+
+`text
+holamundo.war
+holamundo/
+`
+
+La presencia del **archivo WAR** y del directorio extraído permite comprobar que **_Tomcat_** ha realizado el despliegue de la aplicación.
+
+También podemos comprobar el estado del servicio:
+
+```bash
+sudo systemctl status tomcat10
+```
+
+Si aparece como `active (running)`, significa que el servicio **_Tomcat_** está funcionando.
+
+# **7. Acceso a la aplicación desde el navegador**
+Una vez comprobado el despliegue, abrimos un navegador web y accedemos a la siguiente dirección:
+
+`http://localhost:8080/holamundo/`
+
+# 8. **Conclusión**
+
+Mediante esta práctica se ha aprendido a crear una aplicación web sencilla, empaquetarla en formato **WAR** y desplegarla automáticamente en **_Apache Tomcat_**.
+
+Además, se ha podido comprender el funcionamiento del mecanismo de despliegue automático, mediante el cual **_Tomcat_** detecta los archivos **WAR**, extrae su contenido, configura el contexto de la aplicación y prepara los recursos necesarios para ejecutarla.
+
+Finalmente, se ha comprobado que la aplicación funciona correctamente accediendo a ella desde un navegador web mediante su dirección local.
