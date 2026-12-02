@@ -260,8 +260,6 @@ zip -r ~/holamundo.war .
 
 <img width="685" height="129" alt="CD Y ZIP" src="https://github.com/user-attachments/assets/9241edec-0ecb-4827-9568-77563a92c46f" />
 
-<img width="887" height="249" alt="ls y sudo cp" src="https://github.com/user-attachments/assets/84cc371c-7625-495a-a80e-9e0ec2287e2d" />
-
 El comando realiza las siguientes operaciones:
 
 * **zip:** ejecuta la herramienta de compresión.
