@@ -12,3 +12,18 @@ La arquitectura será la siguiente:
 * Puerto 8080, Aplicación web
 
 Utilizaremos un proxy inverso con **mod_proxy**, una alternativa sencilla y habitual frente al conector **AJP**.
+
+## 1. Instalación de Apache
+
+En primer lugar, actualizamos los repositorios de la máquina virtual:
+
+```bash
+sudo apt update
+```
+
+Instalamos _Apache_:
+
+```bash
+sudo apt install apache2 -y
+```
+
